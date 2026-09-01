@@ -1,0 +1,344 @@
+/* :root{
+    --text-sub-heading:#dfb780;
+    --btn-primary:#933C24;
+    --btn-hover-primary:#712a16;
+    --btn-active-primary:#4b1607;
+
+
+
+}
+.header-section{
+    background-image: url(../images/Rectangle\ 10.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+
+.h-heading{
+    font-family: "Sansita Swashed";
+}
+body{
+    font-family: "inter";
+}
+.h-sub-heading{
+    color: var(--text-sub-heading);
+    font-size: 1.4rem;
+    font-weight: 500;
+    font-family: "inter";
+}
+.h-learn-more{
+    color: var(--text-sub-heading);
+    text-decoration: none;
+}
+
+.btn-primary{
+    --bs-btn-bg:var(--btn-primary);
+    --bs-border-color:var(--btn-primary);
+
+    --bs-btn-hover-bg:var(--btn-hover-primary);
+    --bs-btn-hover-border-color:var(--btn-hover-primary);
+
+    --bs-btn-active-bg:var(--btn-active-primary);
+    --bs-btn-active-border-color:var(--btn-active-primary);
+
+}
+/* top product section */
+
+/* .top-product-heading{ */
+
+    /* font-family: "Sanita Swashed";
+    font-size: 3.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+@media(max-width:786px){
+    .top-product-heading{
+        font-size: 2.1rem;
+    }
+}
+@media(max-width:576px){
+    .top-product-heading{
+        font-size: 2.1rem;
+    }
+}
+
+.top-1{
+    background-image: url(../images/background\ of\ products.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top:1rem;
+    border-radius:12px;
+}
+.top-1 img{
+    height: 200px;
+}
+
+
+/* third page */
+/* 
+.img-set{
+    background-image: url(../images/third\ page\ of\ web.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}  */
+
+
+
+:root {
+  --sub-heading: #E9BD8C;
+  --primary: #933C24;
+  --primary-hover: #682513;
+  --primary-active: #421306;
+  --grays-scale:#5D5D5D;
+  --footer-txt-color:#E9BD8D;
+
+
+}
+
+body {
+  font-family: "Inter";
+}
+
+.header-text, .explore-more ,.feature-treat {
+  font-family: "Sansita Swashed", system-ui;
+}
+
+.header-section {
+  background-image: url(../images/start.png);
+  background-repeat: no-repeat;
+  height: 100vh;
+  /* vh stands for view height jitni screen ho gi jis bhi device ki utni height ho jaye gi */
+  background-size: cover;
+  /* ye screen ko cover krti hy */
+  background-position: bottom;
+  /* is sy image ka jo part show krna ho jo crop krna ho wo adjust krty hy */
+}
+
+.top-product-heading{
+
+     font-family: "Sanita Swashed";
+    font-size: 3.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+  /* ye bootstrap mein coustamization ka method hy ab jaha btn-primary class lagy gi to us ka color ye aye ga */
+  --bs-btn-bg: var(--primary);
+  --bs-btn-border-color: var(--primary);
+
+  --bs-btn-hover-bg: var(--primary-hover);
+  --bs-btn-hover-border-color: var(--primary-hover);
+
+  --bs-btn-active-bg: var(--primary-active);
+  --bs-btn-active-border-color: var(--primary-active);
+
+  /* background-color: var(--primary);
+    border-color: var(--primary); */
+}
+
+.link {
+  text-decoration: none;
+  color: var(--sub-heading);
+}
+
+.linkss a { color:white; 
+}
+
+.navigation { margin-left: 10%;}
+.nav-link:hover {
+  color:var(--sub-heading);
+}
+/* top products css by me start */
+
+/* .tp-heading { font-family:"Sansita Swashed";}
+.p-box {height: 380px;
+background-image: url(../images/product-bg.png);
+background-repeat: no-repeat;
+background-size: cover;
+border-radius: 10px;}
+.bottom-content {width: 85%;}
+.info i {font-size: 25px;}
+.img-box {padding-left: 10%;
+height: 60%;}
+.p-name {font-size: 1.4rem;}
+.p-price {font-size: 1.4rem;} */
+
+/* top products css by me end */
+
+
+/*top products css by sir */
+.h-top-products { font-family:"Sansita Swashed";
+font-size: 3.5rem;
+margin-top: 2rem;
+margin-bottom: 2rem;}
+
+.top-1{
+    background-image: url(../images/background\ of\ products.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top:1rem;
+    border-radius:12px;
+}
+.top-1 img{
+    height: 200px;
+}
+
+/*top products css by sir end */
+
+/* off section start  */
+.h-off-section {
+  font-family: "Sansita Swashed";
+  color: var(--primary);
+
+}
+
+.off-sec-container {
+  background-image: url(../images/third\ page\ of\ web.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: 7%;
+}
+
+
+.off-sec-para {
+  color:var(--grays-scale);
+  font-size: 1rem;
+}
+/* off section end  */
+
+
+
+/* explore more section start */
+.menu ul li {
+  display: inline;
+  padding: 1rem;
+  color: var(--grays-scale);
+  font-weight: 700;
+}
+
+.menu ul a {
+   text-decoration-line: underline;
+  text-decoration-color:var(--primary);
+  text-decoration-thickness: 0.4rem;
+  text-decoration-style: solid;
+}
+
+/* explore more section end */
+
+/* about us section start */
+
+.h-about-section {
+  font-family: "Sansita Swashed";
+  font-weight: 500;
+
+}
+
+.about-sec-container {
+  background-image: url(../images/about.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: 7%;
+}
+
+
+.about-sec-para {
+  color:#B9B9B9;
+  font-size: 1rem;
+
+}
+
+/* about us section end */
+
+/* footer section start */
+
+.footer {
+  background-image: url(../images/end.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+.footer-header {
+  color: var(--footer-txt-color);
+  font-size: 2.5rem;
+  width: 80%;
+}
+.follow {
+  color: var(--footer-txt-color);
+  font-size: 1rem;
+  font-weight: 600;
+  padding-left: 7%;
+}
+
+.footer-headings {
+  color: var(--footer-txt-color);
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+.footer-hr {
+  color: var(--footer-txt-color);
+}
+.footer-bottom ul  {
+  color:#F5F5F5;
+  list-style-type: none;
+  padding-left: 0px;
+  margin-top: 1.2rem;
+}
+
+.footer-bottom ul li {
+  margin-top: 0.8rem;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+.date {
+  color: var(--sub-heading);
+  font-size: 0.8rem;
+}
+.date-section {
+  font-size: 1.4rem;
+}
+.date-section p {
+  margin-bottom: 0px;
+}
+
+
+.rights-reserved {
+  color:var(--footer-txt-color);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* media queries */
+@media(max-width:786px){
+
+  .h-top-products{
+    font-size: 2.8rem;
+  }
+
+  .footer-header i { margin-left: 1rem;}
+  
+}
+@media(max-width:992px){
+
+ .date-section {
+  font-size: 1rem;
+}
+
+}
+
+@media(max-width:576px){
+
+  .h-top-products{
+    font-size: 2.1rem;
+  }
+
+.footer-logo {
+  text-align: center;
+}
+
+}
